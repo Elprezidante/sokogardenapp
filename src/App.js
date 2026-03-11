@@ -5,6 +5,7 @@ import Addproducts from './components/Addproducts';
 import Signup from './components/Signup';
 import Signin from './components/Signin';
 import Notfound from './components/Notfound';
+import "bootstrap/dist/css/bootstrap.min.css";
 
 function App() {
   return (
@@ -15,7 +16,7 @@ function App() {
       </header>
       {/* Below are our different routes together with the rendered components */}
       <Routes>
-        <Route path='/'element={<Getproducts />} />
+        <Route path='/home'element={<Getproducts />} />
         <Route path='/addproducts'element={<Addproducts/>}/>
         <Route path='/signup'element={<Signup />}/>
         <Route path='/Signin'element={<Signin />}/>
